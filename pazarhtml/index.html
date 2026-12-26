@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pazarspor - Kurumsal Kimlik (Klon)</title>
+    <style>
+        /* Genel Ayarlar */
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            background-image: url('https://www.transparenttextures.com/patterns/cubes.png');
+        }
+
+        /* Yasal Uyarı Şeridi */
+        .disclaimer-banner {
+            background-color: #d68d30; /* Pazarspor arma vurgu rengi */
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            font-size: 14px;
+            z-index: 1000;
+            position: relative;
+        }
+
+        /* Üst Menü (Header) */
+        header {
+            background-color: #0054a6; /* Pazarspor Mavi (Kendi HEX kodunla değiştirebilirsin) */
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 50px;
+            height: 70px;
+        }
+        
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .logo-area img {
+            height: 50px;
+            background: white;
+            border-radius: 50%;
+            padding: 2px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            color: #e6e6e6;
+        }
+
+        .btn-pazarstore {
+            background-color: #d68d30; /* Yardımcı/Vurgu rengi */
+            color: white;
+            padding: 8px 15px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn-pazarstore:hover {
+            background-color: #b87624;
+        }
+
+        /* Ana İçerik Konteyneri */
+        .container {
+            max-width: 1200px;
+            width: 90%;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            min-height: 800px;
+        }
+
+        .page-title {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+
+        /* PDF Görüntüleyici Alanı */
+        .pdf-section-title {
+            text-align: center;
+            color: #0054a6; /* Pazarspor Mavi */
+            font-weight: bold;
+            font-size: 18px;
+            margin: 0 0 20px 0;
+            text-transform: uppercase;
+        }
+
+        .pdf-viewer-container {
+            width: 100%;
+            height: 850px;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: #ebebeb;
+        }
+
+        .pdf-viewer-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Yasal Uyarı Şeridi -->
+    <div class="disclaimer-banner">
+        DİKKAT: Bu web sayfası resmi Pazarspor web sitesi değildir. Tamamen eğitim ve test amaçlı oluşturulmuş bir taklit (klon) sayfadır.
+    </div>
+
+    <!-- Üst Menü -->
+    <header>
+        <div class="logo-area">
+            <!-- Buraya Pazarspor logosunun linkini veya yerel dosya adını (örn: pazarspor-logo.png) yaz -->
+            <img src="pazarspor-logo.png" alt="Pazarspor Logo">
+            Pazarspor (RESMİ DEĞİL)
+        </div>
+        <nav>
+            <a href="#">Anasayfa</a>
+            <a href="#">Kulüp</a>
+            <a href="#">Haberler</a>
+            <a href="#">Takımlar</a>
+            <a href="#">Altyapı</a>
+            <a href="#">Branşlar</a>
+            <a href="#">İletişim</a>
+            <span>🔍</span>
+            <a href="#" class="btn-pazarstore">PAZARSPOR STORE</a>
+        </nav>
+    </header>
+
+    <!-- Ana İçerik -->
+    <div class="container">
+        <h1 class="page-title">Kurumsal Kimlik</h1>
+
+        <div class="pdf-section-title">Konsept Kurumsal Kimlik PDF Görüntüleyici NOT: Bu tasarım DEMO halindedir, kalitesi düşürülmüştür. Tam kalitede indirmek isterseniz X biyografisindeki linkten veya DM üzerinden indirebilirsiniz.</div>
+        
+        <!-- PDF Görüntüleyici -->
+        <div class="pdf-viewer-container">
+            <!-- src kısmına github'a yükleyeceğin pdf dosyasının adını yazmalısın -->
+            <iframe src="pazarspor-kurumsal-kimlik.pdf" title="Pazarspor Kurumsal Kimlik PDF">
+                Tarayıcınız PDF görüntülemeyi desteklemiyor. Lütfen dosyayı indirin.
+            </iframe>
+        </div>
+
+        <!-- Ziyaretçi Sayacı -->
+        <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee;">
+            <div style="font-size: 13px; color: #666; margin-bottom: 8px; font-weight: bold;">Ziyaretçi Sayısı</div>
+            <!-- Güvenilir SVG Sayaç (AdBlock engeline takılmaz) -->
+            <img src="https://api.visitorbadge.io/api/visitors?path=Vyte53.pazarspor&label=G%C3%96R%C3%9CNT%C3%9CLENME&countColor=%230054a6" alt="Ziyaretçi Sayacı" />
+        </div>
+    </div>
+
+</body>
+</html>
